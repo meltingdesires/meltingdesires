@@ -1,6 +1,10 @@
   <div align="center">
 <sub><i></i></sub>
-<a href="https://pronouns.cc/@bewilderedgaze"><img src="https://img.shields.io/badge/pronouns.cc-%40bewilderedgaze-blue?style=for-the-badge&labelColor=white" /></a>   
+<div align="center">
+
+<a href="https://pronouns.cc/@bewilderedgaze"><img src="https://pixelsafari.neocities.org/favicon/animals/cat/cat61.gif" width="100" /></a>
+
+</div>   
 
 
 
