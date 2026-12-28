@@ -2,7 +2,8 @@
 <sub><i></i></sub>
 <div align="center">
 
-<a href="https://pronouns.cc/@bewilderedgaze"><img src="https://pixelsafari.neocities.org/favicon/animals/cat/cat61.gif" width="100" /></a>
+<a href="https://pronouns.cc/@bewilderedgaze"><img src="<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/9cd486e5-065a-469a-bca1-f69f26a59e0a" />
+" width="100" /></a>
 
 </div>   
 
